@@ -1,0 +1,58 @@
+/* style.css — page layout for Duskline Grand Prix. System fonts only,
+   no external fonts or images. */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: #14101c;
+  color: #f5f2e8;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+  width: 100%;
+  max-width: 1320px;
+}
+
+#game {
+  display: block;
+  width: min(100%, 1280px);
+  height: auto;
+  aspect-ratio: 1280 / 800;
+  background: #2b1a4d;
+  border: 2px solid rgba(245, 242, 232, 0.16);
+  border-radius: 12px;
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.55);
+  outline: none;
+  cursor: pointer;
+}
+
+#game:focus-visible {
+  border-color: #f59e0b;
+}
+
+.hint {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+  color: rgba(245, 242, 232, 0.62);
+  text-align: center;
+}
